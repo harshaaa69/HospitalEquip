@@ -1,0 +1,24 @@
+HospitalEquip Database Migrations
+
+Database schema migrations are managed using Alembic and SQLAlchemy.
+
+Database connection settings are loaded from backend/.env.
+
+Development database:
+hospital_equip_db
+
+Testing database:
+hospital_equip_test_db
+
+Development migration commands:
+
+python -m alembic -x environment=development current
+python -m alembic -x environment=development upgrade head
+
+Testing migration commands:
+
+python -m alembic -x environment=testing current
+python -m alembic -x environment=testing upgrade head
+
+All migration files must be reviewed before execution and tracked through Git.
+Database credentials must never be included in migration files.
