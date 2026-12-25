@@ -7,5 +7,7 @@ from backend.app.models.equipment import Equipment
 from backend.app.models.service_contract import ServiceContract
 from backend.app.models.service_request import ServiceRequest
 from backend.app.models.service_assignment import ServiceAssignment
+from backend.app.models.maintenance_schedule import MaintenanceSchedule
+from backend.app.models.maintenance_record import MaintenanceRecord
 
-__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract", "ServiceRequest", "ServiceAssignment"]
+__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract", "ServiceRequest", "ServiceAssignment", "MaintenanceSchedule", "MaintenanceRecord"]
