@@ -9,5 +9,7 @@ from backend.app.models.service_request import ServiceRequest
 from backend.app.models.service_assignment import ServiceAssignment
 from backend.app.models.maintenance_schedule import MaintenanceSchedule
 from backend.app.models.maintenance_record import MaintenanceRecord
+from backend.app.models.equipment_status_history import EquipmentStatusHistory
+from backend.app.models.risk_assessment import RiskAssessment
 
-__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract", "ServiceRequest", "ServiceAssignment", "MaintenanceSchedule", "MaintenanceRecord"]
+__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract", "ServiceRequest", "ServiceAssignment", "MaintenanceSchedule", "MaintenanceRecord", "EquipmentStatusHistory", "RiskAssessment"]
