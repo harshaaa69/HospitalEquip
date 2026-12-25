@@ -5,5 +5,7 @@ from backend.app.models.equipment_category import EquipmentCategory
 from backend.app.models.vendor import Vendor
 from backend.app.models.equipment import Equipment
 from backend.app.models.service_contract import ServiceContract
+from backend.app.models.service_request import ServiceRequest
+from backend.app.models.service_assignment import ServiceAssignment
 
-__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract"]
+__all__ = ["Role", "Department", "User", "EquipmentCategory", "Vendor", "Equipment", "ServiceContract", "ServiceRequest", "ServiceAssignment"]
